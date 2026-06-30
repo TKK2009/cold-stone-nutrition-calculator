@@ -1,0 +1,79 @@
+category,item,serving_weight_g,serving_note,calories,calories_from_fat,total_fat_g,saturated_fat_g,trans_fat_g,cholesterol_mg,sodium_mg,total_carbohydrate_g,dietary_fiber_g,sugars_g,protein_g
+Candy,Almond Joy®,23,,110,60.0,7.0,4.0,0.0,0,25,13,1,10,1
+Candy,Butterfinger®,36,,170,60.0,7.0,3.5,0.0,0,85,26,1,17,2
+Candy,Chocolate Chips,19,,90,50.0,5.0,3.5,0.0,0,0,12,1,11,1
+Candy,Chocolate Shavings,16,,80,50.0,5.0,3.5,0.0,0,0,8,1,7,1
+Candy,Ghirardelli® Caramel Square,15,,70,35.0,4.0,2.5,0.0,5,20,9,0,8,1
+Candy,Gumballs,28,,100,0.0,0.0,0.0,0.0,0,0,24,0,20,0
+Candy,Gummy Bears,22,,70,0.0,0.0,0.0,0.0,0,15,16,0,12,2
+Candy,Heath® Bar,20,,110,60.0,7.0,3.5,0.0,5,70,12,1,12,1
+Candy,KIT KAT®,22,,110,50.0,6.0,4.0,0.0,0,10,14,0,11,1
+Candy,M&M'S®,22,,110,40.0,4.5,3.0,0.0,0,15,16,0,14,1
+Candy,Nestle® Crunch Bar®,22,,110,50.0,6.0,3.5,0.0,5,35,15,0,12,1
+Candy,Peanut M&M'S®,20,,100,45.0,5.0,2.0,0.0,0,10,12,1,10,2
+Candy,Reese's® Peanut Butter Cups®,32,,160,90.0,10.0,3.5,0.0,0,115,18,1,15,3
+Candy,Reese's® Pieces,19,,100,40.0,4.5,4.0,0.0,0,20,12,0,10,2
+Candy,Snickers®,52,,250,110.0,12.0,4.5,0.0,5,125,31,1,27,4
+Candy,TWIX®,26,,130,50.0,6.0,3.5,0.0,5,50,17,1,12,1
+Candy,White Chocolate Chips,22,,120,50.0,6.0,5.0,0.0,0,50,13,0,13,1
+Candy,Whoppers®,20,,90,30.0,3.5,3.5,0.0,0,55,15,0,13,0
+Candy,YORK® Peppermint Patties,34,,120,25.0,2.5,1.5,0.0,0,10,27,1,22,1
+Fruit,Apple Pie Filling,36,,35,0.0,0.0,0.0,0.0,0,10,9,0,8,0
+Fruit,Bananas,59,,50,0.0,0.0,0.0,0.0,0,0,13,2,7,1
+Fruit,Black Cherries,28,,50,0.0,0.0,0.0,0.0,0,0,13,1,8,0
+Fruit,Blackberries,28,,20,0.0,0.0,0.0,0.0,0,0,4,1,3,0
+Fruit,Blueberries,25,,15,0.0,0.0,0.0,0.0,0,0,3,1,2,0
+Fruit,Cherry Pie Filling,36,,35,0.0,0.0,0.0,0.0,0,10,8,0,6,0
+Fruit,Maraschino Cherries,5,,10,0.0,0.0,0.0,0.0,0,0,2,0,2,0
+Fruit,Peach Pie Filling,36,,35,0.0,0.0,0.0,0.0,0,5,8,0,6,0
+Fruit,Pineapple Tidbits,34,,20,0.0,0.0,0.0,0.0,0,0,4,0,4,0
+Fruit,Raisins,21,,60,0.0,0.0,0.0,0.0,0,0,17,1,13,1
+Fruit,Raspberries,38,,15,0.0,0.0,0.0,0.0,0,0,4,1,2,1
+Fruit,Strawberries,39,,15,0.0,0.0,0.0,0.0,0,0,4,1,2,0
+Nuts,"Cashews, salted",11,,60,45.0,5.0,1.0,0.0,0,45,4,0,0,2
+Nuts,Macadamia,14,,100,100.0,11.0,2.0,0.0,0,0,2,1,1,1
+Nuts,Peanuts,14,,80,60.0,7.0,1.0,0.0,0,0,3,1,1,4
+Nuts,"Pecans, salted",14,,100,90.0,10.0,1.0,0.0,0,55,2,1,1,1
+Nuts,Pistachios,14,,80,60.0,7.0,1.0,0.0,0,55,4,2,1,3
+Nuts,"Roasted Almonds, salted",14,,80,70.0,7.0,0.5,0.0,0,55,3,2,1,3
+Nuts,Sliced Almonds,14,,90,70.0,8.0,0.5,0.0,0,0,3,2,1,3
+Nuts,Walnuts,14,,100,90.0,10.0,1.0,0.0,0,55,2,1,1,2
+Other Mix-ins,Brownies,47,,190,70.0,7.0,2.0,0.0,10,160,30,1,19,2
+Other Mix-ins,Cheesecake Bites,16,,60,30.0,3.5,2.0,0.0,15,45,5,0,3,1
+Other Mix-ins,Chocolate Chip Cookie,14,1/2 cookie,70,25.0,2.5,1.5,0.0,5,85,10,1,6,1
+Other Mix-ins,Chocolate Sprinkles,17,,80,30.0,3.0,2.5,0.0,0,0,13,0,8,0
+Other Mix-ins,Chunky CHIPS AHOY!® Cookie,32,2 cookies,160,70.0,8.0,3.0,0.0,0,110,20,0,10,2
+Other Mix-ins,Coconut,12,,60,40.0,4.5,4.0,0.0,0,30,6,1,5,0
+Other Mix-ins,Cookie Dough - RTE,38,,160,60.0,6.0,3.0,0.0,0,170,25,1,13,1
+Other Mix-ins,Dipped Dough,43,,190,70.0,8.0,5.0,0.0,0,180,28,1,16,1
+Other Mix-ins,GOLDEN OREO® Cookies,23,2 cookies,110,40.0,4.5,1.5,0.0,0,80,17,0,8,1
+Other Mix-ins,Graham Cracker Pie Crust,16,,70,30.0,3.5,0.5,1.5,0,80,10,0,4,1
+Other Mix-ins,Granola,14,,50,5.0,1.0,0.0,0.0,0,35,11,1,4,1
+Other Mix-ins,Marshmallows,14,,50,0.0,0.0,0.0,0.0,0,20,12,0,8,0
+Other Mix-ins,Mother's® Circus Animal Cookies,17,4 cookies,90,,4.5,4.0,0.0,0,30,11,0,7,1
+Other Mix-ins,Nilla® Wafers,8,2 wafers,35,15.0,1.5,0.0,0.0,0,30,5,0,3,0
+Other Mix-ins,OREO Cookies,23,2 cookies,110,40.0,4.5,1.5,0.0,0,90,17,0,9,1
+Other Mix-ins,OREO Pie Crust,16,,80,35.0,4.0,1.5,0.0,0,70,11,0,5,1
+Other Mix-ins,Peanut Butter,24,,140,110.0,12.0,2.5,0.0,0,100,5,1,3,5
+Other Mix-ins,Pretzels,8,,30,5.0,0.0,0.0,0.0,0,170,7,0,0,1
+Other Mix-ins,Rainbow Sprinkles,17,,80,30.0,3.0,2.5,0.0,0,0,13,0,8,0
+Other Mix-ins,Sugar Crystals,12,,50,0.0,0.0,0.0,0.0,0,0,12,0,12,0
+Other Mix-ins,Toasted Coconut,12,,70,50.0,6.0,5.0,0.0,0,0,5,1,4,1
+Other Mix-ins,Yellow Cake,26,,80,25.0,2.5,0.5,0.0,10,135,14,0,9,1
+Toppings,Caramel,18,,60,5.0,0.5,0.0,0.0,0,30,12,0,8,0
+Toppings,Cinnamon,1,,0,0.0,0.0,0.0,0.0,0,0,1,1,0,0
+Toppings,Frosting (White Bettercreme®),12,,45,25.0,3.0,3.0,0.0,0,10,5,0,4,0
+Toppings,Fudge,20,,60,10.0,1.5,1.5,0.0,0,55,11,0,10,1
+Toppings,Honey,18,,50,0.0,0.0,0.0,0.0,0,0,15,0,15,0
+Toppings,Marshmallow Crème,20,,70,0.0,0.0,0.0,0.0,0,15,17,0,12,0
+Toppings,Nutella®,24,,130,70.0,8.0,2.5,0.0,0,10,14,1,13,1
+Toppings,Reese's Peanut Butter Sauce,19,,120,,11.0,2.0,0.0,0,85,3,1,2,4
+Toppings,Rich's® On Top® Whipped Topping,12,,40,25.0,3.0,3.0,0.0,0,0,3,0,3,0
+Waffle Products,Cake Cone,6,,25,0.0,0.0,0.0,0.0,0,15,5,0,0,0
+Waffle Products,Dipped Sprinkled Waffle Cone or Bowl,87,,350,150.0,17.0,15.0,0.0,5,50,49,2,34,2
+Waffle Products,Dipped Waffle Cone or Bowl,79,,310,140.0,15.0,13.0,0.0,5,45,43,2,30,2
+Waffle Products,Sugar Cone,13,,50,0.0,0.0,0.0,0.0,0,20,12,0,3,0
+Waffle Products,Waffle Chips - Dipped,119,,470,200.0,23.0,20.0,0.0,10,70,64,3,45,3
+Waffle Products,Waffle Chips - Plain,65,,160,30.0,3.0,1.0,0.0,10,60,31,0,14,2
+Waffle Products,Waffle Chips - Variety,92,,320,110.0,12.0,10.0,0.0,10,65,48,1,29,3
+Waffle Products,Waffle Cone or Bowl,43,,110,20.0,2.0,0.5,0.0,5,40,21,0,10,1

@@ -1,0 +1,441 @@
+type,flavor,size,serving_weight_g,calories,total_fat_g,saturated_fat_g,trans_fat_g,cholesterol_mg,sodium_mg,total_carbohydrate_g,dietary_fiber_g,sugars_g,added_sugars_g,protein_g
+Ice Cream,Amaretto Ice Cream,Kids,85,200,12.0,7.0,0.0,50,60,21,0,19,14,2
+Ice Cream,Amaretto Ice Cream,Like It,142,340,20.0,12.0,0.5,80,100,36,0,31,24,4
+Ice Cream,Amaretto Ice Cream,Love It,227,540,32.0,20.0,1.0,130,160,57,0,50,38,6
+Ice Cream,Amaretto Ice Cream,Gotta Have It,340,810,48.0,30.0,1.5,195,240,85,0,74,57,9
+Ice Cream,Apple Cinnamon Oatmeal Ice Cream,Kids,85,210,12.0,7.0,0.0,45,70,23,0,19,14,2
+Ice Cream,Apple Cinnamon Oatmeal Ice Cream,Like It,142,350,20.0,12.0,0.5,80,115,38,0,32,24,4
+Ice Cream,Apple Cinnamon Oatmeal Ice Cream,Love It,227,550,31.0,19.0,1.0,125,190,61,0,51,38,7
+Ice Cream,Apple Cinnamon Oatmeal Ice Cream,Gotta Have It,340,830,47.0,29.0,1.5,190,280,91,0,76,57,10
+Ice Cream,Banana Bread Batter Ice Cream,Kids,85,220,10.0,6.0,0.0,35,135,28,0,21,16,2
+Ice Cream,Banana Bread Batter Ice Cream,Like It,142,360,17.0,11.0,0.0,60,220,47,0,34,27,4
+Ice Cream,Banana Bread Batter Ice Cream,Love It,227,580,28.0,17.0,1.0,100,350,75,1,55,43,6
+Ice Cream,Banana Bread Batter Ice Cream,Gotta Have It,340,860,42.0,26.0,1.0,150,530,112,1,82,65,9
+Ice Cream,Banana Ice Cream,Kids,85,190,11.0,7.0,0.0,45,55,21,0,18,13,2
+Ice Cream,Banana Ice Cream,Like It,142,320,18.0,11.0,0.5,75,90,35,0,30,22,4
+Ice Cream,Banana Ice Cream,Love It,227,510,29.0,18.0,1.0,120,150,56,1,48,35,6
+Ice Cream,Banana Ice Cream,Gotta Have It,340,770,44.0,27.0,1.5,175,220,84,1,72,52,9
+Ice Cream,Birthday Cake OREO® Cookie Ice Cream,Kids,85,230,12.0,7.0,0.0,40,110,29,0,22,18,2
+Ice Cream,Birthday Cake OREO® Cookie Ice Cream,Like It,142,390,20.0,11.0,0.5,70,180,48,0,37,31,4
+Ice Cream,Birthday Cake OREO® Cookie Ice Cream,Love It,227,620,32.0,18.0,1.0,110,290,77,1,59,49,6
+Ice Cream,Birthday Cake OREO® Cookie Ice Cream,Gotta Have It,340,920,48.0,27.0,1.5,165,440,115,1,89,74,9
+Ice Cream,Black Cherry Ice Cream,Kids,85,200,11.0,7.0,0.0,45,55,23,0,20,16,2
+Ice Cream,Black Cherry Ice Cream,Like It,142,340,19.0,12.0,0.5,75,95,38,0,34,27,4
+Ice Cream,Black Cherry Ice Cream,Love It,227,540,30.0,19.0,1.0,120,150,60,0,54,43,6
+Ice Cream,Black Cherry Ice Cream,Gotta Have It,340,810,45.0,28.0,1.5,185,230,91,0,81,65,8
+Ice Cream,Boo Batter Ice Cream,Kids,85,220,11.0,7.0,0.0,45,95,26,0,21,17,2
+Ice Cream,Boo Batter Ice Cream,Like It,142,360,19.0,11.0,0.5,75,160,44,0,35,28,4
+Ice Cream,Boo Batter Ice Cream,Love It,227,570,30.0,18.0,1.0,115,260,70,0,56,45,6
+Ice Cream,Boo Batter Ice Cream,Gotta Have It,340,860,45.0,27.0,1.5,175,390,105,0,83,67,9
+Ice Cream,Butter Pecan Ice Cream,Kids,85,200,12.0,7.0,0.0,50,150,22,0,19,15,2
+Ice Cream,Butter Pecan Ice Cream,Like It,142,340,20.0,12.0,0.5,80,250,37,0,32,25,4
+Ice Cream,Butter Pecan Ice Cream,Love It,227,540,31.0,20.0,1.0,125,400,59,0,51,39,6
+Ice Cream,Butter Pecan Ice Cream,Gotta Have It,340,810,47.0,29.0,1.5,190,600,88,0,77,59,9
+Ice Cream,Butterscotch Pudding Ice Cream,Kids,85,220,10.0,7.0,0.0,40,110,29,0,24,21,2
+Ice Cream,Butterscotch Pudding Ice Cream,Like It,142,360,17.0,11.0,0.5,70,180,49,0,41,34,3
+Ice Cream,Butterscotch Pudding Ice Cream,Love It,227,580,28.0,17.0,1.0,115,290,78,0,65,55,5
+Ice Cream,Butterscotch Pudding Ice Cream,Gotta Have It,340,870,42.0,26.0,1.5,170,430,116,0,98,82,8
+Ice Cream,Cake Batter Ganache™ Ice Cream,Kids,85,240,13.0,7.0,0.0,40,95,27,0,22,18,2
+Ice Cream,Cake Batter Ganache™ Ice Cream,Like It,142,390,22.0,12.0,0.5,70,160,46,1,37,30,4
+Ice Cream,Cake Batter Ganache™ Ice Cream,Love It,227,630,34.0,19.0,1.0,110,250,73,1,59,49,6
+Ice Cream,Cake Batter Ganache™ Ice Cream,Gotta Have It,340,940,52.0,28.0,1.5,165,370,110,1,88,73,9
+Ice Cream,Cake Batter Ice Cream®,Kids,85,220,11.0,7.0,0.0,45,95,26,0,21,17,2
+Ice Cream,Cake Batter Ice Cream®,Like It,142,360,19.0,11.0,0.5,75,160,43,0,35,28,4
+Ice Cream,Cake Batter Ice Cream®,Love It,227,580,30.0,18.0,1.0,120,260,70,0,56,45,6
+Ice Cream,Cake Batter Ice Cream®,Gotta Have It,340,860,45.0,27.0,1.5,175,390,104,0,83,67,9
+Ice Cream,Caramel Cardamom Ice Cream,Kids,85,210,11.0,7.0,0.0,45,70,26,0,21,17,2
+Ice Cream,Caramel Cardamom Ice Cream,Like It,142,350,18.0,12.0,0.5,75,120,43,0,35,28,4
+Ice Cream,Caramel Cardamom Ice Cream,Love It,227,560,29.0,18.0,1.0,120,190,68,0,56,45,6
+Ice Cream,Caramel Cardamom Ice Cream,Gotta Have It,340,840,44.0,28.0,1.5,175,280,102,0,84,67,9
+Ice Cream,Caramel Chocolate Cheesecake Ice Cream,Kids,85,210,12.0,7.0,0.0,40,115,23,1,20,16,3
+Ice Cream,Caramel Chocolate Cheesecake Ice Cream,Like It,142,350,20.0,12.0,0.5,70,190,39,1,33,27,5
+Ice Cream,Caramel Chocolate Cheesecake Ice Cream,Love It,227,570,32.0,19.0,1.0,110,310,63,2,53,42,8
+Ice Cream,Caramel Chocolate Cheesecake Ice Cream,Gotta Have It,340,850,48.0,28.0,1.5,165,460,94,3,80,64,11
+Ice Cream,Caramel Latte Ice Cream,Kids,85,210,11.0,7.0,0.0,45,70,24,0,20,16,2
+Ice Cream,Caramel Latte Ice Cream,Like It,142,350,19.0,12.0,0.5,75,115,40,0,34,27,4
+Ice Cream,Caramel Latte Ice Cream,Love It,227,560,30.0,19.0,1.0,120,180,65,0,54,43,6
+Ice Cream,Caramel Latte Ice Cream,Gotta Have It,340,840,45.0,28.0,1.5,180,270,97,0,81,64,9
+Ice Cream,Caramel Truffle Ice Cream,Kids,85,230,13.0,7.0,0.0,35,75,27,1,22,19,3
+Ice Cream,Caramel Truffle Ice Cream,Like It,142,390,21.0,12.0,0.5,60,120,45,2,38,31,5
+Ice Cream,Caramel Truffle Ice Cream,Love It,227,620,34.0,19.0,1.0,100,190,72,2,60,50,8
+Ice Cream,Caramel Truffle Ice Cream,Gotta Have It,340,930,51.0,28.0,1.0,150,290,108,4,90,74,11
+Ice Cream,Chai Cold Brew Ice Cream,Kids,85,190,12.0,8.0,0.0,45,60,25,0,21,17,2
+Ice Cream,Chai Cold Brew Ice Cream,Like It,142,310,20.0,13.0,0.5,75,100,41,0,36,29,4
+Ice Cream,Chai Cold Brew Ice Cream,Love It,227,500,33.0,21.0,1.0,120,160,66,1,57,46,6
+Ice Cream,Chai Cold Brew Ice Cream,Gotta Have It,340,750,49.0,32.0,1.5,180,240,98,1,85,69,8
+Ice Cream,Cheesecake Ice Cream,Kids,85,200,11.0,7.0,0.0,45,85,23,0,19,15,2
+Ice Cream,Cheesecake Ice Cream,Like It,142,340,19.0,12.0,0.5,75,140,39,0,32,25,4
+Ice Cream,Cheesecake Ice Cream,Love It,227,540,30.0,19.0,1.0,120,230,62,0,51,40,6
+Ice Cream,Cheesecake Ice Cream,Gotta Have It,340,820,45.0,28.0,1.5,180,350,93,0,77,60,9
+Ice Cream,Cherry Vanilla Ice Cream,Kids,85,200,11.0,7.0,0.0,45,55,23,0,21,16,2
+Ice Cream,Cherry Vanilla Ice Cream,Like It,142,340,18.0,11.0,0.5,75,95,38,0,34,27,3
+Ice Cream,Cherry Vanilla Ice Cream,Love It,227,540,29.0,18.0,1.0,120,150,61,0,55,44,6
+Ice Cream,Cherry Vanilla Ice Cream,Gotta Have It,340,810,44.0,27.0,1.5,180,230,92,0,82,65,8
+Ice Cream,Chocolate Cake Batter Ice Cream®,Kids,85,220,11.0,7.0,0.0,40,105,26,1,21,17,3
+Ice Cream,Chocolate Cake Batter Ice Cream®,Like It,142,360,19.0,11.0,0.5,65,180,44,1,35,29,5
+Ice Cream,Chocolate Cake Batter Ice Cream®,Love It,227,580,30.0,18.0,1.0,105,290,70,2,57,46,8
+Ice Cream,Chocolate Cake Batter Ice Cream®,Gotta Have It,340,870,44.0,27.0,1.5,160,430,105,3,85,69,12
+Ice Cream,Chocolate Cake Batter™ Ganache Ice Cream,Kids,85,240,13.0,7.0,0.0,35,105,28,1,22,19,3
+Ice Cream,Chocolate Cake Batter™ Ganache Ice Cream,Like It,142,400,21.0,11.0,0.5,60,170,46,2,37,31,5
+Ice Cream,Chocolate Cake Batter™ Ganache Ice Cream,Love It,227,630,34.0,18.0,1.0,100,270,74,3,59,50,8
+Ice Cream,Chocolate Cake Batter™ Ganache Ice Cream,Gotta Have It,340,950,51.0,27.0,1.5,150,410,110,4,89,74,12
+Ice Cream,Chocolate Cupcake Ice Cream,Kids,85,220,12.0,7.0,0.0,40,120,24,1,20,16,3
+Ice Cream,Chocolate Cupcake Ice Cream,Like It,142,360,20.0,12.0,0.5,65,200,40,2,33,27,5
+Ice Cream,Chocolate Cupcake Ice Cream,Love It,227,580,33.0,19.0,1.0,105,320,64,3,53,43,9
+Ice Cream,Chocolate Cupcake Ice Cream,Gotta Have It,340,870,49.0,29.0,1.0,160,480,96,5,79,65,13
+Ice Cream,Chocolate Dipped Strawberry Ice Cream,Kids,85,220,13.0,7.0,0.0,40,55,24,0,21,17,2
+Ice Cream,Chocolate Dipped Strawberry Ice Cream,Like It,142,360,21.0,12.0,0.5,70,90,39,1,35,28,3
+Ice Cream,Chocolate Dipped Strawberry Ice Cream,Love It,227,580,34.0,18.0,1.0,110,140,63,1,55,45,6
+Ice Cream,Chocolate Dipped Strawberry Ice Cream,Gotta Have It,340,860,50.0,28.0,1.5,165,210,94,1,83,67,8
+Ice Cream,Chocolate Hazelnut Ice Cream,Kids,85,220,13.0,8.0,0.0,40,60,23,1,21,17,3
+Ice Cream,Chocolate Hazelnut Ice Cream,Like It,142,370,22.0,13.0,0.5,70,105,38,1,35,28,5
+Ice Cream,Chocolate Hazelnut Ice Cream,Love It,227,600,35.0,20.0,1.0,110,160,61,2,57,44,8
+Ice Cream,Chocolate Hazelnut Ice Cream,Gotta Have It,340,890,52.0,31.0,1.5,165,250,91,4,85,67,13
+Ice Cream,Chocolate Ice Cream,Kids,85,200,12.0,8.0,0.0,45,65,20,1,19,14,3
+Ice Cream,Chocolate Ice Cream,Like It,142,340,20.0,13.0,0.5,75,105,34,1,31,24,5
+Ice Cream,Chocolate Ice Cream,Love It,227,540,32.0,20.0,1.0,120,170,54,2,50,38,8
+Ice Cream,Chocolate Ice Cream,Gotta Have It,340,810,48.0,30.0,1.5,180,260,81,3,75,57,12
+Ice Cream,Chocolate Layer Cake Ice Cream,Kids,85,210,12.0,7.0,0.0,45,115,24,0,20,16,3
+Ice Cream,Chocolate Layer Cake Ice Cream,Like It,142,360,19.0,11.0,0.5,75,200,41,0,33,27,4
+Ice Cream,Chocolate Layer Cake Ice Cream,Love It,227,570,31.0,18.0,1.0,120,310,65,0,53,42,7
+Ice Cream,Chocolate Layer Cake Ice Cream,Gotta Have It,340,850,47.0,27.0,1.5,180,470,97,1,79,63,11
+Ice Cream,Chocolate Malt Ice Cream,Kids,85,220,11.0,7.0,0.0,40,100,25,1,22,18,4
+Ice Cream,Chocolate Malt Ice Cream,Like It,142,370,19.0,12.0,0.5,70,170,41,1,36,30,6
+Ice Cream,Chocolate Malt Ice Cream,Love It,227,580,30.0,19.0,1.0,110,270,66,2,58,47,9
+Ice Cream,Chocolate Malt Ice Cream,Gotta Have It,340,880,45.0,29.0,1.5,165,400,99,3,87,71,14
+Ice Cream,Chocolate Peanut Butter Ice Cream,Kids,85,260,17.0,8.0,0.0,35,130,23,1,19,15,6
+Ice Cream,Chocolate Peanut Butter Ice Cream,Like It,142,440,29.0,13.0,0.0,55,220,38,2,32,25,10
+Ice Cream,Chocolate Peanut Butter Ice Cream,Love It,227,700,46.0,20.0,1.0,90,340,61,3,52,40,16
+Ice Cream,Chocolate Peanut Butter Ice Cream,Gotta Have It,340,1050,68.0,30.0,1.0,130,520,91,5,77,60,24
+Ice Cream,Chocolate Pudding Ice Cream,Kids,85,220,10.0,7.0,0.0,40,100,28,0,23,19,2
+Ice Cream,Chocolate Pudding Ice Cream,Like It,142,360,17.0,11.0,0.5,70,170,47,0,39,32,3
+Ice Cream,Chocolate Pudding Ice Cream,Love It,227,580,28.0,17.0,1.0,115,270,75,0,62,51,5
+Ice Cream,Chocolate Pudding Ice Cream,Gotta Have It,340,870,42.0,26.0,1.5,170,410,113,0,92,77,8
+Ice Cream,Chocolate Raspberry Truffle Ice Cream,Kids,85,210,10.0,7.0,0.0,35,75,25,1,23,18,3
+Ice Cream,Chocolate Raspberry Truffle Ice Cream,Like It,142,350,17.0,11.0,0.5,60,130,42,1,38,30,5
+Ice Cream,Chocolate Raspberry Truffle Ice Cream,Love It,227,550,28.0,18.0,1.0,95,210,67,2,61,49,8
+Ice Cream,Chocolate Raspberry Truffle Ice Cream,Gotta Have It,340,830,42.0,27.0,1.0,145,310,101,3,91,73,12
+Ice Cream,Churro Ice Cream,Kids,85,220,11.0,7.0,0.0,40,95,28,0,23,19,2
+Ice Cream,Churro Ice Cream,Like It,142,370,18.0,11.0,0.5,70,160,47,0,38,32,4
+Ice Cream,Churro Ice Cream,Love It,227,590,29.0,18.0,1.0,115,250,75,1,61,51,6
+Ice Cream,Churro Ice Cream,Gotta Have It,340,880,43.0,26.0,1.5,170,370,113,1,92,76,9
+Ice Cream,Cinnamon Bun Batter Ice Cream,Kids,85,220,10.0,6.0,0.0,40,100,30,0,22,19,2
+Ice Cream,Cinnamon Bun Batter Ice Cream,Like It,142,370,17.0,11.0,0.5,65,170,50,1,37,31,4
+Ice Cream,Cinnamon Bun Batter Ice Cream,Love It,227,590,28.0,17.0,1.0,105,270,80,1,60,50,6
+Ice Cream,Cinnamon Bun Batter Ice Cream,Gotta Have It,340,890,41.0,25.0,1.0,160,410,120,2,90,74,9
+Ice Cream,Cinnamon Ice Cream,Kids,85,200,12.0,7.0,0.0,50,60,22,0,19,14,2
+Ice Cream,Cinnamon Ice Cream,Like It,142,340,20.0,12.0,0.5,80,100,36,1,31,24,4
+Ice Cream,Cinnamon Ice Cream,Love It,227,540,32.0,20.0,1.0,130,160,57,1,50,38,6
+Ice Cream,Cinnamon Ice Cream,Gotta Have It,340,810,48.0,30.0,1.5,195,240,86,2,75,57,9
+Ice Cream,Circus Animal Cookies Ice Cream,Kids,85,230,12.0,8.0,0.0,40,140,28,0,22,18,2
+Ice Cream,Circus Animal Cookies Ice Cream,Like It,142,390,21.0,14.0,0.5,70,230,48,0,37,31,4
+Ice Cream,Circus Animal Cookies Ice Cream,Love It,227,630,33.0,22.0,1.0,110,370,76,0,59,49,6
+Ice Cream,Circus Animal Cookies Ice Cream,Gotta Have It,340,940,50.0,33.0,1.5,160,560,114,0,88,73,10
+Ice Cream,Classic Cookie Dough Ice Cream,Kids,85,220,10.0,6.0,0.0,40,130,29,0,22,19,2
+Ice Cream,Classic Cookie Dough Ice Cream,Like It,142,370,17.0,11.0,0.5,70,220,49,0,37,31,4
+Ice Cream,Classic Cookie Dough Ice Cream,Love It,227,590,28.0,17.0,1.0,110,350,78,0,60,50,6
+Ice Cream,Classic Cookie Dough Ice Cream,Gotta Have It,340,890,42.0,25.0,1.5,165,520,117,0,90,74,10
+Ice Cream,Coconut Ice Cream,Kids,85,200,12.0,7.0,0.0,45,60,22,0,19,15,2
+Ice Cream,Coconut Ice Cream,Like It,142,340,19.0,12.0,0.5,80,100,36,0,32,25,4
+Ice Cream,Coconut Ice Cream,Love It,227,540,31.0,19.0,1.0,125,160,57,0,52,40,6
+Ice Cream,Coconut Ice Cream,Gotta Have It,340,800,47.0,29.0,1.5,190,240,86,0,77,60,9
+Ice Cream,Coffee Ice Cream,Kids,85,200,12.0,7.0,0.0,50,60,21,0,19,14,2
+Ice Cream,Coffee Ice Cream,Like It,142,340,20.0,13.0,0.5,80,100,36,0,31,24,4
+Ice Cream,Coffee Ice Cream,Love It,227,540,32.0,20.0,1.0,130,160,57,0,50,38,6
+Ice Cream,Coffee Ice Cream,Gotta Have It,340,810,48.0,30.0,1.5,195,240,85,0,75,57,9
+Ice Cream,Cookie Butter Ice Cream,Kids,85,240,15.0,8.0,0.0,45,50,24,0,20,16,2
+Ice Cream,Cookie Butter Ice Cream,Like It,142,410,26.0,13.0,0.5,70,85,40,0,33,27,4
+Ice Cream,Cookie Butter Ice Cream,Love It,227,650,41.0,21.0,1.0,115,140,64,0,53,42,6
+Ice Cream,Cookie Butter Ice Cream,Gotta Have It,340,980,61.0,32.0,2.0,175,210,96,1,79,64,9
+Ice Cream,Cookies 'n' Peanut Butter Ice Cream made with OREO® and REESE'S,Kids,85,230,13.0,7.0,0.0,45,90,25,0,20,16,3
+Ice Cream,Cookies 'n' Peanut Butter Ice Cream made with OREO® and REESE'S,Like It,142,380,22.0,12.0,0.5,70,150,41,0,33,27,4
+Ice Cream,Cookies 'n' Peanut Butter Ice Cream made with OREO® and REESE'S,Love It,227,610,36.0,19.0,1.0,115,230,66,1,54,43,7
+Ice Cream,Cookies 'n' Peanut Butter Ice Cream made with OREO® and REESE'S,Gotta Have It,340,910,53.0,29.0,1.5,175,350,99,1,80,64,10
+Ice Cream,Cotton Candy Ice Cream,Kids,85,200,12.0,7.0,0.0,50,60,21,0,18,14,2
+Ice Cream,Cotton Candy Ice Cream,Like It,142,330,20.0,12.0,0.5,80,100,35,0,31,23,4
+Ice Cream,Cotton Candy Ice Cream,Love It,227,540,31.0,20.0,1.0,130,160,56,0,49,37,6
+Ice Cream,Cotton Candy Ice Cream,Gotta Have It,340,800,47.0,29.0,1.5,190,240,84,0,74,56,9
+Sorbet,Countrytime® Pink Lemonade Sorbet,Kids,85,100,0.0,0.0,0.0,0,15,26,0,25,25,0
+Sorbet,Countrytime® Pink Lemonade Sorbet,Like It,142,170,0.0,0.0,0.0,0,20,43,0,42,42,0
+Sorbet,Countrytime® Pink Lemonade Sorbet,Love It,227,280,0.0,0.0,0.0,0,35,68,0,68,68,0
+Sorbet,Countrytime® Pink Lemonade Sorbet,Gotta Have It,340,410,0.0,0.0,0.0,0,50,102,0,101,101,0
+Ice Cream,Dark Chocolate Ice Cream,Kids,85,200,12.0,7.0,0.0,45,100,21,2,18,14,4
+Ice Cream,Dark Chocolate Ice Cream,Like It,142,340,20.0,12.0,0.5,70,170,35,3,30,23,6
+Ice Cream,Dark Chocolate Ice Cream,Love It,227,540,32.0,20.0,1.0,115,270,57,5,48,37,10
+Ice Cream,Dark Chocolate Ice Cream,Gotta Have It,340,810,48.0,30.0,1.5,175,400,85,7,72,55,15
+Ice Cream,Dark Chocolate Peppermint Ice Cream,Kids,85,200,12.0,7.0,0.0,45,100,22,2,18,14,4
+Ice Cream,Dark Chocolate Peppermint Ice Cream,Like It,142,340,20.0,12.0,0.5,70,170,36,3,30,23,6
+Ice Cream,Dark Chocolate Peppermint Ice Cream,Love It,227,540,32.0,20.0,1.0,115,260,58,5,48,36,10
+Ice Cream,Dark Chocolate Peppermint Ice Cream,Gotta Have It,340,810,47.0,30.0,1.5,170,400,87,7,72,54,15
+Ice Cream,Double Chocolate Malt,Kids,85,220,11.0,7.0,0.0,40,75,28,1,25,21,3
+Ice Cream,Double Chocolate Malt,Like It,142,370,18.0,11.0,0.5,65,125,46,1,42,36,5
+Ice Cream,Double Chocolate Malt,Love It,227,590,29.0,18.0,1.0,105,200,74,2,67,57,8
+Ice Cream,Double Chocolate Malt,Gotta Have It,340,880,44.0,27.0,1.5,155,300,111,3,101,85,13
+Ice Cream,Dulce De Leche Ice Cream,Kids,85,210,11.0,7.0,0.0,45,70,25,0,23,18,3
+Ice Cream,Dulce De Leche Ice Cream,Like It,142,350,19.0,12.0,0.5,80,115,42,0,39,30,4
+Ice Cream,Dulce De Leche Ice Cream,Love It,227,570,30.0,19.0,1.0,125,180,67,0,62,48,7
+Ice Cream,Dulce De Leche Ice Cream,Gotta Have It,340,850,45.0,28.0,1.5,185,270,101,0,93,73,10
+Ice Cream,Eggnog Ice Cream,Kids,85,170,10.0,6.0,0.0,45,65,19,0,17,13,2
+Ice Cream,Eggnog Ice Cream,Like It,142,290,16.0,10.0,0.0,75,105,31,0,28,21,4
+Ice Cream,Eggnog Ice Cream,Love It,227,460,26.0,16.0,0.5,125,170,50,0,45,34,6
+Ice Cream,Eggnog Ice Cream,Gotta Have It,340,700,39.0,25.0,1.0,185,250,75,0,68,51,10
+Ice Cream,French Vanilla Ice Cream,Kids,85,200,12.0,7.0,0.0,55,60,22,0,20,15,2
+Ice Cream,French Vanilla Ice Cream,Like It,142,340,20.0,12.0,0.5,95,105,37,0,33,26,4
+Ice Cream,French Vanilla Ice Cream,Love It,227,550,31.0,19.0,1.0,150,160,59,0,53,41,6
+Ice Cream,French Vanilla Ice Cream,Gotta Have It,340,820,47.0,29.0,1.5,225,250,88,0,79,62,9
+Ice Cream,Frozen Hot Chocolate Ice Cream,Kids,85,210,12.0,7.0,0.0,45,160,24,0,21,17,2
+Ice Cream,Frozen Hot Chocolate Ice Cream,Like It,142,350,19.0,12.0,0.5,75,270,40,0,36,28,4
+Ice Cream,Frozen Hot Chocolate Ice Cream,Love It,227,560,31.0,20.0,1.0,120,430,65,1,57,45,6
+Ice Cream,Frozen Hot Chocolate Ice Cream,Gotta Have It,340,840,46.0,29.0,1.5,180,650,97,1,85,67,9
+Ice Cream,Fudge Brownie Batter Ice Cream,Kids,85,220,12.0,7.0,0.0,40,95,27,1,22,18,3
+Ice Cream,Fudge Brownie Batter Ice Cream,Like It,142,370,19.0,11.0,0.5,65,150,44,2,37,31,5
+Ice Cream,Fudge Brownie Batter Ice Cream,Love It,227,600,31.0,18.0,1.0,105,250,71,2,60,49,9
+Ice Cream,Fudge Brownie Batter Ice Cream,Gotta Have It,340,900,46.0,27.0,1.5,155,370,106,4,89,73,13
+Ice Cream,Fudge Mint Cookie Ice Cream,Kids,85,220,13.0,8.0,0.0,40,60,23,1,20,16,3
+Ice Cream,Fudge Mint Cookie Ice Cream,Like It,142,370,21.0,13.0,0.5,70,100,39,1,34,26,5
+Ice Cream,Fudge Mint Cookie Ice Cream,Love It,227,570,34.0,21.0,1.0,110,160,62,2,54,42,8
+Ice Cream,Fudge Mint Cookie Ice Cream,Gotta Have It,340,890,51.0,32.0,1.5,165,240,93,3,80,63,12
+Ice Cream,Fudge Truffle Ice Cream,Kids,85,210,11.0,7.0,0.0,35,105,26,1,23,19,3
+Ice Cream,Fudge Truffle Ice Cream,Like It,142,360,18.0,12.0,0.0,60,170,44,2,39,32,6
+Ice Cream,Fudge Truffle Ice Cream,Love It,227,570,29.0,19.0,1.0,95,280,70,4,62,50,9
+Ice Cream,Fudge Truffle Ice Cream,Gotta Have It,340,850,43.0,28.0,1.0,140,420,105,6,93,76,13
+Ice Cream,Ghirardelli® Chocolate Ice Cream,Kids,85,200,12.0,7.0,0.0,45,60,23,2,17,13,3
+Ice Cream,Ghirardelli® Chocolate Ice Cream,Like It,142,340,20.0,12.0,0.5,75,100,38,4,29,22,4
+Ice Cream,Ghirardelli® Chocolate Ice Cream,Love It,227,540,32.0,20.0,1.0,120,160,61,6,46,35,7
+Ice Cream,Ghirardelli® Chocolate Ice Cream,Gotta Have It,340,800,48.0,30.0,1.5,180,230,92,8,69,53,11
+Ice Cream,Golden OREO® Cookie Ice Cream,Kids,85,220,13.0,7.0,0.0,45,95,25,0,20,16,2
+Ice Cream,Golden OREO® Cookie Ice Cream,Like It,142,370,21.0,12.0,0.5,75,160,42,0,33,26,4
+Ice Cream,Golden OREO® Cookie Ice Cream,Love It,227,600,34.0,19.0,1.0,120,260,67,0,53,42,6
+Ice Cream,Golden OREO® Cookie Ice Cream,Gotta Have It,340,900,50.0,29.0,1.5,175,390,100,0,79,63,9
+Ice Cream,Gooey Butter Cake Ice Cream,Kids,85,220,11.0,6.0,0.0,50,115,28,0,22,18,2
+Ice Cream,Gooey Butter Cake Ice Cream,Like It,142,360,18.0,11.0,0.5,80,190,47,0,36,30,4
+Ice Cream,Gooey Butter Cake Ice Cream,Love It,227,580,28.0,17.0,1.0,130,310,75,0,58,44,6
+Ice Cream,Gooey Butter Cake Ice Cream,Gotta Have It,340,870,42.0,25.0,1.0,195,460,112,0,87,72,9
+Ice Cream,Green Tea Ice Cream,Kids,85,200,12.0,7.0,0.0,50,60,21,0,19,14,3
+Ice Cream,Green Tea Ice Cream,Like It,142,340,20.0,12.0,0.5,80,100,35,0,31,24,4
+Ice Cream,Green Tea Ice Cream,Love It,227,540,32.0,20.0,1.0,130,160,57,0,50,38,7
+Ice Cream,Green Tea Ice Cream,Gotta Have It,340,820,48.0,30.0,1.5,195,240,85,0,74,56,10
+Ice Cream,JELL-O® Banana Cream Pudding Ice Cream,Kids,85,210,10.0,6.0,0.0,40,170,26,0,22,18,2
+Ice Cream,JELL-O® Banana Cream Pudding Ice Cream,Like It,142,340,17.0,11.0,0.5,70,280,44,0,37,30,3
+Ice Cream,JELL-O® Banana Cream Pudding Ice Cream,Love It,227,550,27.0,17.0,1.0,110,450,70,0,60,48,5
+Ice Cream,JELL-O® Banana Cream Pudding Ice Cream,Gotta Have It,340,820,41.0,26.0,1.5,165,670,105,1,90,72,8
+Ice Cream,Kettle Corn Ice Cream,Kids,85,210,12.0,7.0,0.0,50,85,22,0,19,15,2
+Ice Cream,Kettle Corn Ice Cream,Like It,142,350,21.0,12.0,0.5,80,140,37,0,32,24,4
+Ice Cream,Kettle Corn Ice Cream,Love It,227,560,33.0,20.0,1.0,125,220,59,0,51,39,6
+Ice Cream,Kettle Corn Ice Cream,Gotta Have It,340,840,49.0,29.0,1.5,190,330,88,1,76,58,9
+Ice Cream,Key Lime Ice Cream,Kids,85,210,12.0,7.0,0.0,50,55,25,0,22,18,2
+Ice Cream,Key Lime Ice Cream,Like It,142,360,19.0,12.0,0.5,80,95,42,0,36,30,4
+Ice Cream,Key Lime Ice Cream,Love It,227,570,31.0,19.0,1.0,130,150,66,0,58,47,6
+Ice Cream,Key Lime Ice Cream,Gotta Have It,340,850,46.0,28.0,1.5,195,220,99,0,87,71,8
+Ice Cream,Kulfi Ice Cream,Kids,85,220,11.0,7.0,0.0,45,65,26,0,24,12,3
+Ice Cream,Kulfi Ice Cream,Like It,142,360,19.0,12.0,0.5,75,110,43,0,40,20,5
+Ice Cream,Kulfi Ice Cream,Love It,227,580,30.0,19.0,1.0,120,170,69,0,64,32,8
+Ice Cream,Kulfi Ice Cream,Gotta Have It,340,860,45.0,28.0,1.5,180,260,103,0,95,48,12
+Sorbet,Lemon Sorbet,Kids,85,90,0.0,0.0,0.0,0,10,23,0,23,23,0
+Sorbet,Lemon Sorbet,Like It,142,160,0.0,0.0,0.0,0,15,39,0,38,38,0
+Sorbet,Lemon Sorbet,Love It,227,250,0.0,0.0,0.0,0,25,62,0,61,61,0
+Sorbet,Lemon Sorbet,Gotta Have It,340,380,0.0,0.0,0.0,0,40,93,0,92,92,0
+Ice Cream,Lucky Charms™ Ice Cream,Kids,85,210,12.0,7.0,0.0,45,85,24,0,19,15,3
+Ice Cream,Lucky Charms™ Ice Cream,Like It,142,350,19.0,12.0,0.5,75,140,40,0,32,25,4
+Ice Cream,Lucky Charms™ Ice Cream,Love It,227,560,31.0,19.0,1.0,125,230,64,1,52,40,7
+Ice Cream,Lucky Charms™ Ice Cream,Gotta Have It,340,840,46.0,28.0,1.5,185,350,96,1,77,60,10
+Ice Cream,Mango Ice Cream,Kids,85,190,10.0,6.0,0.0,40,50,22,0,20,16,2
+Ice Cream,Mango Ice Cream,Like It,142,310,17.0,11.0,0.5,70,85,37,0,33,26,3
+Ice Cream,Mango Ice Cream,Love It,227,500,27.0,17.0,1.0,110,140,59,0,53,42,5
+Ice Cream,Mango Ice Cream,Gotta Have It,340,750,41.0,26.0,1.5,165,210,88,1,80,63,8
+Ice Cream,Marbled Cake Batter™ Ice Cream,Kids,85,210,12.0,7.0,0.0,45,80,23,0,20,16,3
+Ice Cream,Marbled Cake Batter™ Ice Cream,Like It,142,350,19.0,12.0,0.5,75,135,39,1,33,26,4
+Ice Cream,Marbled Cake Batter™ Ice Cream,Love It,227,560,31.0,19.0,1.0,120,220,62,1,53,42,7
+Ice Cream,Marbled Cake Batter™ Ice Cream,Gotta Have It,340,840,46.0,29.0,1.5,180,330,93,2,80,62,11
+Ice Cream,Marshmallow Ice Cream,Kids,85,210,11.0,7.0,0.0,45,60,25,0,19,15,2
+Ice Cream,Marshmallow Ice Cream,Like It,142,340,18.0,11.0,0.5,75,100,41,0,31,25,3
+Ice Cream,Marshmallow Ice Cream,Love It,227,550,29.0,18.0,1.0,115,160,66,0,50,39,5
+Ice Cream,Marshmallow Ice Cream,Gotta Have It,340,820,43.0,27.0,1.5,175,240,99,0,75,59,8
+Ice Cream,Milk & Cookies Ice Cream made with Chips Ahoy!®,Kids,85,220,13.0,8.0,0.0,45,75,24,0,20,16,2
+Ice Cream,Milk & Cookies Ice Cream made with Chips Ahoy!®,Like It,142,370,22.0,13.0,0.5,75,125,41,0,33,26,4
+Ice Cream,Milk & Cookies Ice Cream made with Chips Ahoy!®,Love It,227,600,34.0,20.0,1.0,120,200,65,0,53,42,6
+Ice Cream,Milk & Cookies Ice Cream made with Chips Ahoy!®,Gotta Have It,340,900,52.0,30.0,1.5,175,290,97,0,79,63,9
+Ice Cream,Mint Ice Cream,Kids,85,200,12.0,7.0,0.0,45,60,22,0,20,16,2
+Ice Cream,Mint Ice Cream,Like It,142,340,19.0,12.0,0.5,80,95,37,0,34,27,4
+Ice Cream,Mint Ice Cream,Love It,227,540,31.0,19.0,1.0,125,150,60,0,54,42,6
+Ice Cream,Mint Ice Cream,Gotta Have It,340,810,46.0,29.0,1.5,190,230,90,0,81,64,9
+Ice Cream,Mocha Ice Cream,Kids,85,200,12.0,7.0,0.0,45,65,21,1,19,14,3
+Ice Cream,Mocha Ice Cream,Like It,142,340,20.0,12.0,0.5,75,105,34,1,31,24,5
+Ice Cream,Mocha Ice Cream,Love It,227,540,32.0,20.0,1.0,120,170,55,2,50,38,8
+Ice Cream,Mocha Ice Cream,Gotta Have It,340,820,48.0,30.0,1.5,180,250,82,3,75,57,12
+Sorbet,Mojito Sorbet,Kids,85,110,0.0,0.0,0.0,0,10,27,0,26,22,0
+Sorbet,Mojito Sorbet,Like It,142,190,1.0,0.0,0.0,0,15,44,0,43,43,0
+Sorbet,Mojito Sorbet,Love It,227,300,1.0,0.5,0.0,0,25,71,0,69,69,0
+Sorbet,Mojito Sorbet,Gotta Have It,340,450,2.0,1.0,0.0,0,35,106,0,103,103,0
+Ice Cream,OREO® Crème Ice Cream,Kids,85,280,18.0,9.0,0.0,40,65,25,0,23,20,2
+Ice Cream,OREO® Crème Ice Cream,Like It,142,460,31.0,14.0,0.0,65,105,42,0,39,33,3
+Ice Cream,OREO® Crème Ice Cream,Love It,227,740,49.0,23.0,1.0,105,170,68,0,62,53,5
+Ice Cream,OREO® Crème Ice Cream,Gotta Have It,340,1100,73.0,34.0,1.0,155,250,101,0,93,79,7
+Ice Cream,Oatmeal Cookie Batter Ice Cream,Kids,85,210,12.0,7.0,0.0,45,75,23,0,19,14,2
+Ice Cream,Oatmeal Cookie Batter Ice Cream,Like It,142,350,20.0,12.0,0.5,80,125,38,0,32,23,4
+Ice Cream,Oatmeal Cookie Batter Ice Cream,Love It,227,550,31.0,19.0,1.0,125,200,61,0,51,37,7
+Ice Cream,Oatmeal Cookie Batter Ice Cream,Gotta Have It,340,830,47.0,29.0,1.5,190,300,91,0,76,55,10
+Ice Cream,Orange Dreamsicle Ice Cream,Kids,85,200,12.0,7.0,0.0,50,60,21,0,18,14,2
+Ice Cream,Orange Dreamsicle Ice Cream,Like It,142,330,20.0,12.0,0.5,80,100,35,0,31,23,4
+Ice Cream,Orange Dreamsicle Ice Cream,Love It,227,530,31.0,20.0,1.0,130,160,55,0,49,37,6
+Ice Cream,Orange Dreamsicle Ice Cream,Gotta Have It,340,800,47.0,29.0,1.5,190,240,83,0,73,56,9
+Sorbet,Orange Sorbet,Kids,85,90,0.0,0.0,0.0,0,10,22,0,22,22,0
+Sorbet,Orange Sorbet,Like It,142,150,0.0,0.0,0.0,0,15,38,0,37,37,0
+Sorbet,Orange Sorbet,Love It,227,250,0.0,0.0,0.0,0,25,60,0,60,60,0
+Sorbet,Orange Sorbet,Gotta Have It,340,370,0.0,0.0,0.0,0,40,90,0,89,89,0
+Ice Cream,Peach Ice Cream,Kids,85,200,11.0,7.0,0.0,45,60,23,0,21,16,2
+Ice Cream,Peach Ice Cream,Like It,142,340,19.0,12.0,0.5,75,100,39,0,34,27,3
+Ice Cream,Peach Ice Cream,Love It,227,540,30.0,18.0,1.0,120,160,63,0,55,44,6
+Ice Cream,Peach Ice Cream,Gotta Have It,340,810,44.0,28.0,1.5,180,240,94,0,82,65,8
+Sorbet,Peach Mango Sorbet,Kids,85,100,0.0,0.0,0.0,0,10,26,0,25,25,0
+Sorbet,Peach Mango Sorbet,Like It,142,170,0.0,0.0,0.0,0,20,43,0,42,42,0
+Sorbet,Peach Mango Sorbet,Love It,227,280,0.0,0.0,0.0,0,35,68,0,68,67,0
+Sorbet,Peach Mango Sorbet,Gotta Have It,340,410,0.0,0.0,0.0,0,50,102,0,101,101,0
+Ice Cream,Peanut Butter & Jelly Ice Cream,Kids,85,240,13.0,7.0,0.0,40,95,26,0,21,16,3
+Ice Cream,Peanut Butter & Jelly Ice Cream,Like It,142,390,22.0,12.0,0.5,65,160,43,0,34,27,5
+Ice Cream,Peanut Butter & Jelly Ice Cream,Love It,227,630,36.0,19.0,1.0,100,260,69,1,55,44,9
+Ice Cream,Peanut Butter & Jelly Ice Cream,Gotta Have It,340,940,54.0,29.0,1.0,155,380,104,1,82,65,13
+Ice Cream,Peanut Butter Cookie Dough Ice Cream,Kids,85,230,12.0,7.0,0.0,40,160,27,0,21,17,3
+Ice Cream,Peanut Butter Cookie Dough Ice Cream,Like It,142,380,20.0,11.0,0.5,70,260,45,0,34,28,5
+Ice Cream,Peanut Butter Cookie Dough Ice Cream,Love It,227,610,33.0,18.0,1.0,110,420,71,0,55,45,8
+Ice Cream,Peanut Butter Cookie Dough Ice Cream,Gotta Have It,340,920,49.0,27.0,1.5,165,630,107,0,82,68,12
+Ice Cream,Peanut Butter Ice Cream,Kids,85,230,15.0,8.0,0.0,45,85,21,0,18,14,4
+Ice Cream,Peanut Butter Ice Cream,Like It,142,380,24.0,13.0,0.5,75,140,35,1,30,23,6
+Ice Cream,Peanut Butter Ice Cream,Love It,227,610,39.0,20.0,1.0,120,230,56,1,48,36,10
+Ice Cream,Peanut Butter Ice Cream,Gotta Have It,340,910,58.0,30.0,1.5,180,340,84,1,72,54,14
+Ice Cream,Peppermint Mocha Ice Cream,Kids,85,210,12.0,7.0,0.0,45,65,21,1,19,14,3
+Ice Cream,Peppermint Mocha Ice Cream,Like It,142,340,20.0,12.0,0.5,75,105,35,1,31,23,5
+Ice Cream,Peppermint Mocha Ice Cream,Love It,227,550,32.0,20.0,1.0,120,170,57,2,49,38,8
+Ice Cream,Peppermint Mocha Ice Cream,Gotta Have It,340,820,47.0,30.0,1.5,180,250,85,3,74,56,12
+Sorbet,Pineapple Orange Banana Sorbet,Kids,85,90,0.0,0.0,0.0,0,10,23,0,23,19,0
+Sorbet,Pineapple Orange Banana Sorbet,Like It,142,160,0.0,0.0,0.0,0,15,39,0,38,31,0
+Sorbet,Pineapple Orange Banana Sorbet,Love It,227,250,0.0,0.0,0.0,0,20,62,1,60,50,1
+Sorbet,Pineapple Orange Banana Sorbet,Gotta Have It,340,380,0.0,0.0,0.0,0,30,93,1,90,74,1
+Sorbet,Pineapple Sorbet,Kids,85,90,0.0,0.0,0.0,0,10,21,0,21,19,0
+Sorbet,Pineapple Sorbet,Like It,142,140,0.0,0.0,0.0,0,15,35,0,35,32,0
+Sorbet,Pineapple Sorbet,Love It,227,230,0.0,0.0,0.0,0,20,56,0,56,51,0
+Sorbet,Pineapple Sorbet,Gotta Have It,340,350,0.0,0.0,0.0,0,30,84,0,84,77,0
+Ice Cream,Pineapple Upside Down Cake Ice Cream,Kids,85,200,11.0,7.0,0.0,40,90,24,0,19,14,2
+Ice Cream,Pineapple Upside Down Cake Ice Cream,Like It,142,340,18.0,11.0,0.5,65,150,40,0,32,24,4
+Ice Cream,Pineapple Upside Down Cake Ice Cream,Love It,227,540,29.0,18.0,1.0,105,240,64,0,51,38,6
+Ice Cream,Pineapple Upside Down Cake Ice Cream,Gotta Have It,340,810,43.0,27.0,1.0,155,370,96,0,76,57,9
+Ice Cream,Pistachio Ice Cream,Kids,85,200,12.0,7.0,0.0,50,65,21,0,19,14,2
+Ice Cream,Pistachio Ice Cream,Like It,142,340,20.0,12.0,0.5,80,105,36,0,32,24,4
+Ice Cream,Pistachio Ice Cream,Love It,227,540,32.0,20.0,1.0,130,170,57,0,51,39,6
+Ice Cream,Pistachio Ice Cream,Gotta Have It,340,810,48.0,30.0,1.5,195,250,85,0,76,58,9
+Ice Cream,Pistachio Pudding Ice Cream,Kids,85,220,11.0,7.0,0.0,40,220,29,0,24,20,2
+Ice Cream,Pistachio Pudding Ice Cream,Like It,142,360,18.0,11.0,0.5,70,360,48,0,41,34,3
+Ice Cream,Pistachio Pudding Ice Cream,Love It,227,580,29.0,17.0,1.0,115,580,76,0,65,54,5
+Ice Cream,Pistachio Pudding Ice Cream,Gotta Have It,340,870,43.0,26.0,1.5,170,870,114,0,97,81,8
+Ice Cream,Pumpkin Cheesecake Ice Cream,Kids,85,190,11.0,7.0,0.0,45,80,22,0,19,15,2
+Ice Cream,Pumpkin Cheesecake Ice Cream,Like It,142,320,18.0,11.0,0.5,70,130,37,0,32,25,3
+Ice Cream,Pumpkin Cheesecake Ice Cream,Love It,227,520,28.0,18.0,1.0,115,210,59,0,50,39,5
+Ice Cream,Pumpkin Cheesecake Ice Cream,Gotta Have It,340,770,43.0,27.0,1.5,170,310,89,0,76,59,8
+Ice Cream,Pumpkin Ice Cream,Kids,85,170,9.0,6.0,0.0,35,70,21,0,19,15,2
+Ice Cream,Pumpkin Ice Cream,Like It,142,290,15.0,9.0,0.0,60,120,35,0,31,24,3
+Ice Cream,Pumpkin Ice Cream,Love It,227,460,24.0,15.0,1.0,100,190,55,0,49,39,5
+Ice Cream,Pumpkin Ice Cream,Gotta Have It,340,690,36.0,23.0,1.0,145,290,83,0,74,58,7
+Ice Cream,Pumpkin Spice Latte,Kids,85,200,12.0,8.0,0.0,50,60,21,0,19,14,2
+Ice Cream,Pumpkin Spice Latte,Like It,142,340,20.0,13.0,0.5,80,100,35,0,31,24,4
+Ice Cream,Pumpkin Spice Latte,Love It,227,540,32.0,20.0,1.0,130,160,57,0,50,38,6
+Ice Cream,Pumpkin Spice Latte,Gotta Have It,340,810,48.0,30.0,1.5,195,240,85,0,75,57,9
+Ice Cream,REESE'S Peanut Butter Cup Ice Cream,Kids,85,240,15.0,8.0,0.0,40,115,22,1,20,15,4
+Ice Cream,REESE'S Peanut Butter Cup Ice Cream,Like It,142,400,25.0,13.0,0.5,65,190,36,2,33,26,7
+Ice Cream,REESE'S Peanut Butter Cup Ice Cream,Love It,227,630,40.0,20.0,1.0,105,300,58,3,53,41,11
+Ice Cream,REESE'S Peanut Butter Cup Ice Cream,Gotta Have It,340,950,60.0,31.0,1.5,160,450,87,5,79,62,17
+Ice Cream,Raspberry Ice Cream,Kids,85,200,11.0,7.0,0.0,45,55,22,0,19,15,2
+Ice Cream,Raspberry Ice Cream,Like It,142,330,19.0,12.0,0.5,75,95,37,0,32,25,4
+Ice Cream,Raspberry Ice Cream,Love It,227,530,30.0,19.0,1.0,120,150,59,0,52,40,6
+Ice Cream,Raspberry Ice Cream,Gotta Have It,340,800,45.0,28.0,1.5,180,230,88,0,78,59,9
+Sorbet,Raspberry Sorbet,Kids,85,90,0.0,0.0,0.0,0,10,23,0,23,23,0
+Sorbet,Raspberry Sorbet,Like It,142,160,0.0,0.0,0.0,0,15,39,0,38,38,0
+Sorbet,Raspberry Sorbet,Love It,227,250,0.0,0.0,0.0,0,25,62,0,61,60,0
+Sorbet,Raspberry Sorbet,Gotta Have It,340,380,0.0,0.0,0.0,0,35,93,0,91,90,0
+Ice Cream,Red Velvet Cake Batter Ice Cream,Kids,85,220,11.0,6.0,0.0,40,130,28,0,21,18,3
+Ice Cream,Red Velvet Cake Batter Ice Cream,Like It,142,370,18.0,11.0,0.5,70,220,47,0,36,29,4
+Ice Cream,Red Velvet Cake Batter Ice Cream,Love It,227,590,29.0,17.0,1.0,115,350,74,0,57,47,7
+Ice Cream,Red Velvet Cake Batter Ice Cream,Gotta Have It,340,890,44.0,25.0,1.0,170,530,112,1,85,70,10
+Ice Cream,Red Velvet Cake Ice Cream,Kids,85,220,11.0,6.0,0.0,45,135,26,0,20,16,3
+Ice Cream,Red Velvet Cake Ice Cream,Like It,142,360,19.0,11.0,0.0,75,230,43,0,34,27,5
+Ice Cream,Red Velvet Cake Ice Cream,Love It,227,580,30.0,17.0,1.0,120,360,69,1,54,43,8
+Ice Cream,Red Velvet Cake Ice Cream,Gotta Have It,340,870,45.0,26.0,1.0,175,540,103,1,80,65,11
+Ice Cream,Rum Raisin Ice Cream,Kids,85,200,12.0,7.0,0.0,50,60,21,1,19,14,2
+Ice Cream,Rum Raisin Ice Cream,Like It,142,340,20.0,12.0,0.5,80,100,36,1,31,24,4
+Ice Cream,Rum Raisin Ice Cream,Love It,227,550,32.0,20.0,1.0,130,160,57,1,50,38,6
+Ice Cream,Rum Raisin Ice Cream,Gotta Have It,340,820,48.0,30.0,1.5,195,240,86,2,74,56,9
+Ice Cream,Salted Caramel Ice Cream,Kids,85,210,11.0,7.0,0.0,50,170,25,0,21,17,2
+Ice Cream,Salted Caramel Ice Cream,Like It,142,350,19.0,12.0,0.5,85,280,42,0,35,28,4
+Ice Cream,Salted Caramel Ice Cream,Love It,227,560,30.0,18.0,1.0,135,440,66,0,56,45,6
+Ice Cream,Salted Caramel Ice Cream,Gotta Have It,340,840,45.0,28.0,1.5,200,660,99,0,84,67,9
+Ice Cream,Salted Chocolate Caramel Ice Cream,Kids,85,230,14.0,7.0,0.0,40,140,25,0,21,17,2
+Ice Cream,Salted Chocolate Caramel Ice Cream,Like It,142,390,23.0,12.0,0.5,70,240,42,1,36,29,4
+Ice Cream,Salted Chocolate Caramel Ice Cream,Love It,227,620,37.0,20.0,1.0,115,380,67,1,57,46,6
+Ice Cream,Salted Chocolate Caramel Ice Cream,Gotta Have It,340,930,55.0,29.0,1.5,170,570,100,2,85,69,9
+Ice Cream,Sea Salt Fudge Ice Cream,Kids,85,200,12.0,7.0,0.0,45,210,22,1,20,16,3
+Ice Cream,Sea Salt Fudge Ice Cream,Like It,142,340,19.0,12.0,0.5,70,340,36,1,33,26,5
+Ice Cream,Sea Salt Fudge Ice Cream,Love It,227,550,31.0,20.0,1.0,115,550,58,2,53,41,8
+Ice Cream,Sea Salt Fudge Ice Cream,Gotta Have It,340,820,47.0,29.0,1.5,170,830,87,3,80,62,12
+Ice Cream,Sea Salt Sweet Cream Ice Cream,Kids,85,200,12.0,7.0,0.0,50,180,21,0,19,14,2
+Ice Cream,Sea Salt Sweet Cream Ice Cream,Like It,142,340,20.0,13.0,0.5,80,290,35,0,31,24,4
+Ice Cream,Sea Salt Sweet Cream Ice Cream,Love It,227,540,32.0,20.0,1.0,130,470,56,0,50,38,6
+Ice Cream,Sea Salt Sweet Cream Ice Cream,Gotta Have It,340,810,48.0,30.0,1.5,195,700,84,0,75,57,9
+Ice Cream,Sea Salt Vanilla Bean Ice Cream,Kids,85,200,12.0,7.0,0.0,50,210,21,0,19,14,2
+Ice Cream,Sea Salt Vanilla Bean Ice Cream,Like It,142,340,20.0,12.0,0.5,80,350,35,0,31,24,4
+Ice Cream,Sea Salt Vanilla Bean Ice Cream,Love It,227,540,32.0,20.0,1.0,130,560,55,0,50,38,6
+Ice Cream,Sea Salt Vanilla Bean Ice Cream,Gotta Have It,340,810,47.0,30.0,1.5,195,840,83,0,74,56,9
+Frozen Dessert,Silk® Chocolate Almondmilk,Kids,85,170,8.0,6.0,0.0,0,70,25,1,18,18,1
+Frozen Dessert,Silk® Chocolate Almondmilk,Like It,142,280,13.0,10.0,0.0,0,115,41,1,30,30,1
+Frozen Dessert,Silk® Chocolate Almondmilk,Love It,227,450,21.0,16.0,0.0,0,190,66,2,47,47,2
+Frozen Dessert,Silk® Chocolate Almondmilk,Gotta Have It,340,680,31.0,25.0,0.0,0,280,99,3,71,71,3
+Ice Cream,Snickerdoodle Cookie Ice Cream,Kids,85,220,10.0,6.0,0.0,40,130,29,0,22,19,2
+Ice Cream,Snickerdoodle Cookie Ice Cream,Like It,142,370,17.0,11.0,0.5,70,220,49,0,37,31,4
+Ice Cream,Snickerdoodle Cookie Ice Cream,Love It,227,590,28.0,17.0,1.0,110,350,78,0,60,50,6
+Ice Cream,Snickerdoodle Cookie Ice Cream,Gotta Have It,340,890,42.0,25.0,1.5,165,520,118,1,90,74,10
+Ice Cream,Strawberry Cake Batter Ice Cream®,Kids,85,210,10.0,6.0,0.0,40,90,26,0,21,17,2
+Ice Cream,Strawberry Cake Batter Ice Cream®,Like It,142,350,17.0,11.0,0.5,70,150,44,0,35,29,4
+Ice Cream,Strawberry Cake Batter Ice Cream®,Love It,227,560,28.0,17.0,1.0,110,240,70,0,57,46,6
+Ice Cream,Strawberry Cake Batter Ice Cream®,Gotta Have It,340,840,42.0,26.0,1.5,165,360,105,0,85,69,9
+Ice Cream,Strawberry Cheesecake Ice Cream,Kids,85,200,11.0,7.0,0.0,45,75,23,0,20,16,2
+Ice Cream,Strawberry Cheesecake Ice Cream,Like It,142,330,18.0,11.0,0.5,70,130,39,0,33,26,3
+Ice Cream,Strawberry Cheesecake Ice Cream,Love It,227,530,28.0,18.0,1.0,115,210,63,0,52,41,5
+Ice Cream,Strawberry Cheesecake Ice Cream,Gotta Have It,340,790,42.0,27.0,1.5,170,310,94,0,78,62,8
+Ice Cream,Strawberry Ice Cream,Kids,85,200,11.0,7.0,0.0,45,55,22,0,19,15,2
+Ice Cream,Strawberry Ice Cream,Like It,142,330,19.0,12.0,0.5,75,95,36,0,32,25,3
+Ice Cream,Strawberry Ice Cream,Love It,227,530,30.0,19.0,1.0,120,150,58,0,52,40,6
+Ice Cream,Strawberry Ice Cream,Gotta Have It,340,790,45.0,28.0,1.5,180,220,87,0,77,60,8
+Sorbet,Strawberry Lemonade Sorbet,Kids,85,100,0.0,0.0,0.0,0,10,24,0,24,23,0
+Sorbet,Strawberry Lemonade Sorbet,Like It,142,160,0.0,0.0,0.0,0,15,40,0,39,38,0
+Sorbet,Strawberry Lemonade Sorbet,Love It,227,260,0.0,0.0,0.0,0,25,64,0,63,62,0
+Sorbet,Strawberry Lemonade Sorbet,Gotta Have It,340,390,0.0,0.0,0.0,0,35,96,0,94,92,0
+Sorbet,Strawberry Mango Banana Sorbet,Kids,85,90,0.0,0.0,0.0,0,10,23,0,23,22,0
+Sorbet,Strawberry Mango Banana Sorbet,Like It,142,160,0.0,0.0,0.0,0,15,39,0,38,37,0
+Sorbet,Strawberry Mango Banana Sorbet,Love It,227,250,0.0,0.0,0.0,0,20,63,0,61,59,0
+Sorbet,Strawberry Mango Banana Sorbet,Gotta Have It,340,380,0.0,0.0,0.0,0,30,94,0,91,88,0
+Ice Cream,Strawberry Marshmallow Ice Cream,Kids,85,200,10.0,6.0,0.0,40,55,25,0,19,15,2
+Ice Cream,Strawberry Marshmallow Ice Cream,Like It,142,330,17.0,10.0,0.5,70,95,42,0,32,26,3
+Ice Cream,Strawberry Marshmallow Ice Cream,Love It,227,530,27.0,17.0,1.0,110,150,67,0,51,41,5
+Ice Cream,Strawberry Marshmallow Ice Cream,Gotta Have It,340,800,40.0,25.0,1.5,165,230,100,0,77,61,8
+Ice Cream,Strawberry Shortcake Ice Cream,Kids,85,210,11.0,7.0,0.0,40,105,25,0,20,17,2
+Ice Cream,Strawberry Shortcake Ice Cream,Like It,142,350,19.0,12.0,0.5,70,170,41,0,34,28,4
+Ice Cream,Strawberry Shortcake Ice Cream,Love It,227,560,30.0,19.0,1.0,115,280,65,0,54,44,6
+Ice Cream,Strawberry Shortcake Ice Cream,Gotta Have It,340,840,45.0,28.0,1.0,170,420,98,0,81,66,9
+Sorbet,Strawberry Sorbet,Kids,85,100,0.0,0.0,0.0,0,10,24,0,24,24,0
+Sorbet,Strawberry Sorbet,Like It,142,160,0.0,0.0,0.0,0,15,40,0,40,39,0
+Sorbet,Strawberry Sorbet,Love It,227,260,0.0,0.0,0.0,0,25,64,0,63,63,0
+Sorbet,Strawberry Sorbet,Gotta Have It,340,390,0.0,0.0,0.0,0,35,96,0,95,94,0
+Ice Cream,Sweet Cream Ice Cream,Kids,85,200,12.0,8.0,0.0,50,60,21,0,19,14,2
+Ice Cream,Sweet Cream Ice Cream,Like It,142,340,20.0,13.0,0.5,80,100,35,0,31,24,4
+Ice Cream,Sweet Cream Ice Cream,Love It,227,540,32.0,20.0,1.0,130,160,56,0,50,38,6
+Ice Cream,Sweet Cream Ice Cream,Gotta Have It,340,810,48.0,30.0,1.5,195,240,84,0,75,57,9
+Ice Cream,Vanilla Bean Ice Cream,Kids,85,200,12.0,7.0,0.0,50,80,20,0,18,14,2
+Ice Cream,Vanilla Bean Ice Cream,Like It,142,340,20.0,12.0,0.5,80,135,34,0,31,23,4
+Ice Cream,Vanilla Bean Ice Cream,Love It,227,540,31.0,20.0,1.0,125,220,55,0,49,37,6
+Ice Cream,Vanilla Bean Ice Cream,Gotta Have It,340,810,47.0,29.0,1.5,190,330,82,0,73,56,9
+Ice Cream,Vanilla Lite™ No Sugar Added Ice Cream,Kids,85,120,3.5,2.0,0.0,15,90,24,0,6,0,4
+Ice Cream,Vanilla Lite™ No Sugar Added Ice Cream,Like It,142,200,6.0,3.5,0.0,25,150,40,0,10,0,6
+Ice Cream,Vanilla Lite™ No Sugar Added Ice Cream,Love It,227,330,10.0,6.0,0.0,40,240,63,0,15,0,10
+Ice Cream,Vanilla Lite™ No Sugar Added Ice Cream,Gotta Have It,340,490,14.0,9.0,0.0,60,360,95,0,23,0,14
+Sorbet,Watermelon Sorbet,Kids,85,100,0.0,0.0,0.0,0,10,24,0,23,23,0
+Sorbet,Watermelon Sorbet,Like It,142,160,0.0,0.0,0.0,0,20,40,0,39,38,0
+Sorbet,Watermelon Sorbet,Love It,227,260,0.0,0.0,0.0,0,30,64,0,62,61,0
+Sorbet,Watermelon Sorbet,Gotta Have It,340,390,0.0,0.0,0.0,0,50,96,0,92,92,0

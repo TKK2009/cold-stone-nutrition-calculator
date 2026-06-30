@@ -1,0 +1,27 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# --- Virtual environments (do NOT push the local venv) ---
+venv/
+.venv/
+env/
+ENV/
+
+# --- Streamlit ---
+# Local secrets should never be committed (the app currently needs none).
+.streamlit/secrets.toml
+
+# --- OS / editor cruft ---
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/
+
+# --- Claude Code local tooling state (not needed to run the app) ---
+.claude/

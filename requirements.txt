@@ -1,0 +1,6 @@
+# Runtime dependencies for the Streamlit app (app.py).
+# Only what the deployed app actually imports: Streamlit + pandas.
+# (pdfplumber is NOT here on purpose -- it's used only by the offline
+#  scripts/parse_nutrition.py build step, not by the running app.)
+streamlit==1.58.0
+pandas==3.0.3
